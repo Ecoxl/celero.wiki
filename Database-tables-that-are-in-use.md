@@ -12,7 +12,7 @@ These are the all the tables that system uses in our DB. Other tables are in use
 * t_cmpny_prsnl
 * t_prj_cmpny
 * t_prj_cnsltnt
-* gis_world (could be a problem)
+* gis_world **(could be a problem)**
 * t_prj
 * t_user
 * t_cmpny_clstr
@@ -35,7 +35,7 @@ These are the all the tables that system uses in our DB. Other tables are in use
 * t_cp_is_candidate
 * t_cp_company_project
 * t_costbenefit_temp
-*** There is a set_cba method that could be a problem here.**
+* **There is a set_cba method that could be a problem here.**
 
 ## Cpscoping_model.php 
 * t_cp_allocation
